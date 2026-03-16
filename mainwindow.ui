@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ===== WHOLE APPLICATION ===== */
+QWidget {
+    background-color: #ECE9D8;              /* classic beige */
+    font-family: &quot;MS Shell Dlg 2&quot;;
+    font-size: 10pt;
+    color: black;
+}
+
+/* ===== HEADINGS / LABELS ===== */
+QLabel {
+    font-weight: bold;
+}
+
+/* ===== INPUT FIELDS ===== */
+QLineEdit {
+    background-color: white;
+    border: 1px solid #7F9DB9;
+    padding: 3px;
+    font-weight: normal;
+}
+
+/* ===== BUTTONS (ADD / SAVE / CLOSE) ===== */
+QPushButton {
+    background-color: #ECE9D8;
+    border: 1px solid #7F9DB9;
+    padding: 4px 14px;
+    font-weight: bold;
+}
+QPushButton:pressed {
+    background-color: #D4D0C8;
+}
+
+/* ===== TABLE ===== */
+QTableWidget {
+    background-color: white;
+    gridline-color: black;
+    border: 1px solid black;
+}
+
+/* ===== TABLE HEADER ===== */
+QHeaderView::section {
+    background-color: #D4D0C8;
+    border: 1px solid black;
+    padding: 4px;
+    font-weight: bold;
+}
+
+/* ===== TABLE CELLS ===== */
+QTableWidget::item {
+    border: 1px solid black;
+    padding: 4px;
+}
+
+/* ===== SELECTED ROW ===== */
+QTableWidget::item:selected {
+    background-color: #C0C0C0;
+    color: black;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QTableWidget" name="tableWidget">
+      <property name="verticalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <property name="horizontalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <attribute name="horizontalHeaderVisible">
+       <bool>true</bool>
+      </attribute>
+      <attribute name="verticalHeaderVisible">
+       <bool>true</bool>
+      </attribute>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
